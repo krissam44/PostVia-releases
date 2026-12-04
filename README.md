@@ -2,7 +2,7 @@
 
 **Le publipostage par e-mail.** Un message personnalisé, une liste de destinataires importée d'Excel, des pièces jointes : chacun reçoit le sien, avec son nom, son code, son montant, et s'il le faut sa propre pièce jointe (son relevé, sa facture). Sans abonnement ni cloud.
 
-PostVia est une application de bureau gratuite pour **Windows et Linux**. Les mails partent par votre propre serveur de messagerie, et vos listes restent sur votre ordinateur.
+PostVia est une application de bureau pour **Windows et Linux**, utilisable gratuitement (voir [Version gratuite et version complète](#version-gratuite-et-version-complète)). Les mails partent par votre propre serveur de messagerie, et vos listes restent sur votre ordinateur.
 
 ## Pour qui
 
@@ -21,6 +21,21 @@ Celui qui envoie régulièrement le même mail à des dizaines ou des centaines 
 - **Les campagnes** : toutes dans une seule base. La campagne du mois suivant se prépare en un clic (Dupliquer), et chaque envoi est consigné dans un historique.
 
 Un guide complet est intégré à l'application (menu **Aide**).
+
+## Version gratuite et version complète
+
+PostVia est le même programme dans les deux cas : il n'y a rien à réinstaller pour passer de l'une à l'autre.
+
+| | Version gratuite | Version complète |
+|---|---|---|
+| Campagnes envoyées | 2 | sans limite |
+| Destinataires par campagne | 50 | sans limite |
+| Adresses pour le mail d'essai | 3 | sans limite |
+| Toutes les fonctions (import, champs, pièces personnelles, programmation, retours…) | ✅ | ✅ |
+
+- Une campagne compte au premier vrai envoi, pas au mail d'essai. La supprimer ne libère pas sa place.
+- **Renvoyer une campagne sans la modifier ne compte pas** (reprise d'un envoi interrompu, renvoi des échecs). Modifiée (objet, message, pièces jointes, liste), elle compte comme une nouvelle campagne.
+- La version complète s'active avec une **clé de licence** à votre nom, dans **Paramètres → Licence**. Votre nom s'affiche ensuite dans **À propos**.
 
 ## Télécharger
 
